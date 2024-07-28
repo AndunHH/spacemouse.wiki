@@ -34,3 +34,11 @@ If you were able to select the correct port in 3 once, you may skip this step in
 
 This steps are a little bit complicated, but they are only necessary for the very first upload (or if you bricked your device with wrong firmware or board selections). 
 Focus on finding the correct port first. If you can't select the correct port, don't even try hitting on upload. Focus on finding the port first. Secondly, get the timing for the upload right. Even if you now, what you are doing, this may take up to five retries.
+
+# Typical error messages ...
+... that could bring you to this site
+
+```
+avrdude: ser_open(): can't open device "\.\COM7": acces denied
+Upload failed: Upload Error: exit status 1
+```

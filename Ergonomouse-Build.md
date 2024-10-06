@@ -42,12 +42,12 @@ I just bought original Cherry MX Keys and they worked perfectly without any prob
 
 ![Cherry MX switches and key caps](images/CherryMX-KeyCaps.png)
 
-For the two buttons "R" and "T": Jose suggests small tactile button switch. Unfortunately, mine were too big, which denied the final assembly of the knob. Therefore a did a cut out in the R and T cap with a simple negative volume block in the slicer: Cut out 1.3mm in the middle with 6.5mm width. 
+For the two buttons "R" and "T": Jose suggests small tactile button switch. Unfortunately, mine were too big, which denied the final assembly of the knob. Therefore I did a cut out in the R and T cap with a simple negative volume block in the slicer: Cut out 1.3mm in the middle with 6.5mm width. 
  
 ![Details for the switches R and T](images/knobSwitchesDetail.png)
 
 ## Getting the encoder 
-I bought the KY-040 Encoder. After assembly of the knob, I wondered why my shaft is too long. Than I noticed, that Jose suggests "KY-040 Encoder (no thread, 14mm hole distance)" in his PDF. Obviosy, my encoder has this shaft. Therefore I needed some modifications on the top of the knob.
+I bought the KY-040 Encoder. After assembly of the knob, I wondered why my shaft is too long. Than I noticed, that Jose suggests "KY-040 Encoder (no thread, 14mm hole distance)" in his PDF. Obviously, my encoder has a thread ... Therefore I needed some modifications on the top of the knob, see below. Therefore I can't recommend a proper source right now.
 
 ![Encoder KY-040 with cables](images/KY-040-Encoder.png)
 
@@ -57,7 +57,7 @@ M8 bolts and nuts are suggested to add additional weight to the model. This is n
 2 mm screws: You will need a lot of them in different lengths. I bought a set of them for around 10 €, which I recommend doing!
 
 # Printing and preparing the parts
-I printed the parts in Prusament Galaxy Black PLA on a Prusa MK4S without bigger problems. Here are some suggestions, remarks.
+I printed the parts in Prusament Galaxy Black PLA on a Prusa MK4S without bigger problems. Here are some suggestions and remarks.
 
 ## Printing the main body
 I printed the many body for the left hand in one piece on the MK4S. I used classical support, which needed much effort to clean up. Next time I would try (and suggest to do!) using organic/tree support.
@@ -97,7 +97,7 @@ This main axis channel for the four balls needed much sanding and lubricant to g
 
 
 ## Cables, junctions etc.
-To connect all 5V and GND connectors, I used atwo XH plug and sockets:
+To connect all 5V and GND connectors, I used two XH plug and sockets:
 ![Details of the junction box for GND and 5V](images/JunctionSockets.png)
 
 
@@ -116,8 +116,8 @@ The main purpose of the washer is to disable the "click" / the integrated switch
 Even though, I think the ball bearing is not necessary. Just using the encoder as a bearing on it's own should be enough in a next iteration.
 
 ## LEDs
-I have no proper LEDs jet in the system. 
-Another problem: There is jet no Pin on the arduino left to use a digital, more intelligent led stripe. We have to work on this in the repo and reuse some pins e.g. from the keys. 
+I have no proper LEDs in the system. 
+Another problem: There is yet no pin on the arduino left to use a digital, more intelligent led stripe. We have to work on this in the repo and reuse some pins e.g. from the keys. 
 
 # Calibration
 
@@ -125,7 +125,7 @@ I followed the instructions from the main repo and copied the config_sample.h an
 
 One point to struggle for beginners is always, that the printed X and Y on the joystick may not be the same as the X and Y we are using. 
 
-Please consider the main picture from the repo and the following detail explanations in the following pictures. Long story short: Ignore the printed X and Y on the joystick and reassign pins or invert them until the serial output give the correct values for the correct channels. 
+Please consider the main picture from the repo and the detail explanations in the following pictures. Long story short: Ignore the printed X and Y on the joystick and reassign pins or invert them until the serial output give the correct values for the correct channels. 
 
 ![Mapping of the axis A, B, C and D](images/pins-axis.png)
 
